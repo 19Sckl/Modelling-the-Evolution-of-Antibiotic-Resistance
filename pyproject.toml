@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resevo"
+version = "0.1.0"
+description = "Stochastic population-genetics simulations of antibiotic resistance evolution under different exposure patterns"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "19Sckl" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+notebook = ["jupyterlab", "nbconvert"]
+
+[project.urls]
+Repository = "https://github.com/19Sckl/Modelling-the-Evolution-of-Antibiotic-Resistance"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: statistical tests that take a few seconds"]
