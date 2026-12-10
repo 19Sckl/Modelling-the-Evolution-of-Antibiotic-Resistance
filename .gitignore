@@ -8,6 +8,9 @@ dist/
 .venv/
 venv/
 
+# output of antibiotic_resistance_model.py (the tracked copies are in figures/ and results/)
+/output/
+
 # notebooks
 .ipynb_checkpoints/
 
