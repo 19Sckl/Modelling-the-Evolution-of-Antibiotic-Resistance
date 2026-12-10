@@ -3,6 +3,7 @@
 [![tests](https://github.com/19Sckl/Modelling-the-Evolution-of-Antibiotic-Resistance/actions/workflows/tests.yml/badge.svg)](https://github.com/19Sckl/Modelling-the-Evolution-of-Antibiotic-Resistance/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/19Sckl/Modelling-the-Evolution-of-Antibiotic-Resistance/blob/main/notebooks/run_in_colab.ipynb)
 
 A population-genetics simulation of bacteria evolving resistance to an
 antibiotic, built to answer one question:
@@ -167,6 +168,17 @@ properties.
 
 ## Getting started
 
+### In the browser
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/19Sckl/Modelling-the-Evolution-of-Antibiotic-Resistance/blob/main/notebooks/run_in_colab.ipynb)
+
+The button opens [`notebooks/run_in_colab.ipynb`](notebooks/run_in_colab.ipynb)
+in Google Colab. It downloads the code, runs two of the experiments, and lets
+you try your own exposure patterns. Nothing to install; you only need a Google
+account.
+
+### On your own computer
+
 Python 3.10 or newer.
 
 ```bash
@@ -279,7 +291,7 @@ results/             CSV output of the experiments (the numbers behind the figur
 figures/             the figures
 docs/model.md        full model description, parameters, validation
 docs/results.md      full results
-notebooks/           walkthrough notebook
+notebooks/           walkthrough notebook, and one that runs the model on Google Colab
 examples/            minimal script
 tests/               unit tests
 ```
