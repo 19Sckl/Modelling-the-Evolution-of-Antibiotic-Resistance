@@ -25,6 +25,10 @@ should not fail at random.
   and commit the new CSV in `results/` together with the new figure, so that
   the numbers quoted in the README stay in step with the code.
 - If a default parameter changes, update the table in `docs/model.md`.
+- `antibiotic_resistance_model.py` is a copy of `src/resevo/` and
+  `experiments/` in one file. Please make the same change there, and check that
+  `python antibiotic_resistance_model.py --only NN` still gives the same CSV as
+  the script in `experiments/`.
 
 ## Style
 
