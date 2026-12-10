@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Modelling the Evolution of Antibiotic Resistance"
+type: software
+authors:
+  - name: "19Sckl"
+version: 0.1.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/19Sckl/Modelling-the-Evolution-of-Antibiotic-Resistance"
+abstract: >-
+  A stochastic population-genetics simulation of bacteria acquiring stepwise
+  antibiotic resistance, used to compare how different drug exposure patterns
+  (constant, periodic dosing, missed doses, ramps, drug holidays) change the
+  speed and probability of resistance evolution.
+keywords:
+  - antibiotic resistance
+  - population genetics
+  - stochastic simulation
+  - pharmacodynamics
+  - evolutionary rescue
