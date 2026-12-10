@@ -1,0 +1,9 @@
+scenario,description,n_reps,p_cleared,p_resistant,p_sensitive,p_resistance_seen,median_time_to_resistance,mean_final_log2_mic
+none,no antibiotic,500,0,0,1,0,nan,1.95714e-06
+submic,"constant, 0.25 × MIC",500,0,1,0,1,136,1.99999
+window,"constant, 2 × MIC",500,0,1,0,1,13,4.00012
+high,"constant, 8 × MIC",500,1,0,0,0,nan,nan
+q12_good,"twice daily for 7 days, adequate dose",500,1,0,0,0,nan,nan
+q12_low,"twice daily for 7 days, dose too low",500,0.056,0.944,0,0.944,21,4.00015
+q12_missed,"adequate dose, 40% of doses missed",500,0.41,0.004,0.586,0.004,110,0.0271316
+ramp,slow ramp: dose doubles every 24 h up to 32 × MIC,500,0,1,0,1,67,6
