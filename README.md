@@ -202,6 +202,26 @@ All experiments use fixed seeds, so a rerun reproduces the CSV files in
 `results/`. (A different numpy version may draw different random numbers, in
 which case expect differences within the statistical noise.)
 
+### Everything in one file
+
+If you would rather read or run a single script,
+[`antibiotic_resistance_model.py`](antibiotic_resistance_model.py) contains the
+whole thing: the model, the simulation, and all eleven experiments with their
+figures. It only needs numpy, scipy and matplotlib, so there is nothing to
+install from this repository:
+
+```bash
+pip install numpy scipy matplotlib
+python antibiotic_resistance_model.py              # everything, 15 to 25 minutes
+python antibiotic_resistance_model.py --quick      # a tenth of the replicates
+python antibiotic_resistance_model.py --only 04 07 # just some of the experiments
+python antibiotic_resistance_model.py --list
+```
+
+It writes to `output/figures` and `output/results` and gives the same numbers
+as the scripts in `experiments/`. It is the same code as in `src/resevo/` and
+`experiments/`, put end to end.
+
 ## Using the simulator
 
 ```python
@@ -246,6 +266,7 @@ script that produces a figure.
 ## What is in the repository
 
 ```
+antibiotic_resistance_model.py   the whole project as one script
 src/resevo/          the simulator
     model.py           parameters, dose-response function
     regimens.py        exposure patterns
